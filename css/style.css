@@ -1337,6 +1337,19 @@ input[type="submit"] {
     margin-top: 5px;
 }
 
+/* სამუშაო საათების სია */
+.hours-list {
+    list-style: none;
+    max-width: 270px;
+}
+
+.hours-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #ccc;
+}
+
 /* Map Wrapper */
 .map-wrapper {
     height: 450px;
