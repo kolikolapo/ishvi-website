@@ -2152,3 +2152,24 @@ html, body {
     }
 }
 }
+/* ===== ჯავშნის ფორმა: შენიშვნა და კალენდარი ===== */
+.booking-form .full-width { margin-left: 0; margin-right: 0; }
+.form-hint { color: #999; font-size: 0.85rem; margin: -8px 0 16px; }
+.form-hint.is-error { color: #e8a87c; }
+.booking-form select:disabled { opacity: 0.6; }
+.booking-form input[readonly] { cursor: url('../img/cursor-white.png'), pointer; }
+.booking-form .form-row .form-group { min-width: 0; }
+
+.flatpickr-calendar { background: #1e2424; border: 1px solid var(--primary-color); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6); }
+.flatpickr-calendar .flatpickr-months .flatpickr-month,
+.flatpickr-calendar .flatpickr-weekdays,
+.flatpickr-calendar span.flatpickr-weekday { background: #1e2424; color: var(--primary-color); }
+.flatpickr-calendar.arrowTop:before, .flatpickr-calendar.arrowTop:after { border-bottom-color: var(--primary-color); }
+.flatpickr-calendar.arrowBottom:before, .flatpickr-calendar.arrowBottom:after { border-top-color: var(--primary-color); }
+.flatpickr-calendar .flatpickr-day { color: #fff; cursor: url('../img/cursor-white.png'), pointer; }
+.flatpickr-calendar .flatpickr-day.today { border-color: var(--primary-color); }
+.flatpickr-calendar .flatpickr-day:hover,
+.flatpickr-calendar .flatpickr-day.selected,
+.flatpickr-calendar .flatpickr-day.selected:hover { background: var(--primary-color); border-color: var(--primary-color); color: #111; }
+.flatpickr-calendar .flatpickr-day.flatpickr-disabled,
+.flatpickr-calendar .flatpickr-day.flatpickr-disabled:hover { background: transparent; border-color: transparent; color: rgba(255, 255, 255, 0.2); cursor: default; }
